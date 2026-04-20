@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For My Love 💖</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        text-align: center;
+        color: #fff;
+    }
+    .card {
+        background: rgba(255,255,255,0.15);
+        padding: 30px;
+        border-radius: 20px;
+        backdrop-filter: blur(10px);
+        box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    }
+    h1 {
+        font-size: 40px;
+    }
+    p {
+        font-size: 20px;
+    }
+    button {
+        margin-top: 20px;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 10px;
+        background: #ff4d6d;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>💖 [Noor] 💖</h1>
+    <p>You are the best thing in my life ❤️</p>
+    <p>I’m lucky to have you 🤞</p>
+    <p>Always stay with me forever 💕</p>
+
+    <button onclick="showMessage()">Click Me</button>
+    <p id="hiddenMsg" style="display:none;">I love you sooo much 😍</p>
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("hiddenMsg").style.display = "block";
+}
+</script>
+
+</body>
+</html>
